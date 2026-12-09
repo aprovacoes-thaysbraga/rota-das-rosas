@@ -1,6 +1,6 @@
 const CLIENTE = {
   nome: "Rota das Rosas",
-  mes: "Novembro/Dezembro 2026",
+  mes: "Novembro 2026 a Janeiro 2027",
   usuario: "rotadasrosas",
   bio: "Curadoria de viagens sob medida, do primeiro orçamento ao embarque. Por Onai.",
   iniciais: "RR",
@@ -9,7 +9,7 @@ const CLIENTE = {
 };
 
 const POSTS = [
-  { data:"2026-11-16", tema:"Como funciona", tipo:"carrossel", titulo:"Curadoria x Agência", legenda:"Tem um jeito de viajar em que o roteiro já vem pronto e é o mesmo pra todo mundo. Funciona, mas dificilmente tem a ver com você.\n\nComigo a conversa começa do outro lado. Antes de falar em hotel, voo ou passeio, eu quero entender quem vai viajar. Com quem você vai, o que te deixa feliz quando está fora de casa, o que você já sabe que não aguenta mais (fila entra nessa lista quase sempre, eu sei).\n\nSó depois disso a viagem começa a ganhar forma. E tem uma parte de que eu não abro mão: do primeiro orçamento até o dia do embarque, quem fala com você sou eu. Você não precisa repetir a sua história para uma pessoa nova a cada mensagem, nem correr atrás de ninguém quando bate uma dúvida.\n\nSe você conhece alguém que já comprou uma viagem e depois não achou mais quem a atendesse, manda esse post pra ela. Ou guarda pra você, pra quando for escolher quem vai montar a próxima.\n\n#curadoriadeviagens #viagemsobmedida #roteiropersonalizado", slides:[
+{ data:"2026-11-16", tema:"Como funciona", tipo:"carrossel", titulo:"Curadoria x Agência", legenda:"Tem um jeito de viajar em que o roteiro já vem pronto e é o mesmo pra todo mundo. Funciona, mas dificilmente tem a ver com você.\n\nComigo a conversa começa do outro lado. Antes de falar em hotel, voo ou passeio, eu quero entender quem vai viajar. Com quem você vai, o que te deixa feliz quando está fora de casa, o que você já sabe que não aguenta mais (fila entra nessa lista quase sempre, eu sei).\n\nSó depois disso a viagem começa a ganhar forma. E tem uma parte de que eu não abro mão: do primeiro orçamento até o dia do embarque, quem fala com você sou eu. Você não precisa repetir a sua história para uma pessoa nova a cada mensagem, nem correr atrás de ninguém quando bate uma dúvida.\n\nSe você conhece alguém que já comprou uma viagem e depois não achou mais quem a atendesse, manda esse post pra ela. Ou guarda pra você, pra quando for escolher quem vai montar a próxima.\n\n#curadoriadeviagens #viagemsobmedida #roteiropersonalizado", slides:[
       {img:"imagens/p01-1.jpg"},
       {img:"imagens/p01-2.jpg"},
       {img:"imagens/p01-3.jpg"},
@@ -58,4 +58,196 @@ const POSTS = [
   { data:"2026-12-12", tema:"Respiro", tipo:"imagem", titulo:"Respiro: tem cidade que só se entende à noite", legenda:"Roma de dia tem muita gente e muita pressa. À noite a cidade fica mais quieta, e o Coliseu iluminado ganha outro peso.\n\nTem cidade que só se entende quando o movimento diminui, e Roma é uma delas.\n\nBom fim de semana pra você.\n\nFoto: Rome Colosseum, Wikimedia Commons, CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Rome_Colosseum_(51364913872).jpg).\n#roma #viagemsobmedida #curadoriadeviagens", slides:[
       {img:"imagens/p12-1.jpg"}
     ] },
+{
+  "data": "2026-12-14",
+  "tema": "Bastidor",
+  "tipo": "carrossel",
+  "titulo": "O que eu olho num hotel",
+  "legenda": "Hotel bonito na foto não basta.\n\nA foto mostra o quarto. Não mostra se o lugar está limpo, onde ele fica de verdade, nem o que os hóspedes contam depois da estadia.\n\nAntes de indicar um hotel, eu confiro seis coisas: se tem três estrelas ou mais (hostel eu não indico), a limpeza, que é o que mais pesa na minha avaliação, a localização, a reputação nas avaliações dos hóspedes, a qualidade do café da manhã e da comida, e a educação e o atendimento de quem recebe você.\n\nÉ a parte da curadoria que ninguém vê, e a que mais muda a viagem.\n\nQual foi o hotel que mais te surpreendeu, pra bem ou pra mal?\n\n#curadoriadeviagens #hotelboutique #viagemsobmedida #europa",
+  "slides": [
+   {
+    "img": "imagens/p13-1.jpg"
+   },
+   {
+    "img": "imagens/p13-2.jpg"
+   },
+   {
+    "img": "imagens/p13-3.jpg"
+   },
+   {
+    "img": "imagens/p13-4.jpg"
+   },
+   {
+    "img": "imagens/p13-5.jpg"
+   }
+  ]
+ },
+ {
+  "data": "2026-12-17",
+  "tema": "Histórias",
+  "tipo": "reel",
+  "titulo": "Lisboa: receita secreta desde 1837",
+  "legenda": "A receita do pastel de Belém é guardada desde 1837.\n\nEla nasceu no Mosteiro dos Jerónimos. Quando Portugal fechou os conventos, em 1834, a receita saiu de lá, e três anos depois uma casa ao lado começou a vender o doce. Continua no mesmo endereço, e a receita fica numa sala chamada Oficina do Segredo, conhecida só pelos mestres pasteleiros.\n\nFica em Belém, a poucos passos do mosteiro e perto da Torre de Belém.\n\nVocê já provou o original?\n\nFonte: Turismo de Lisboa (visitlisboa.com). Fotos: Heather Cowper (CC BY 2.0) e Norbert Nagel (CC BY-SA 4.0), via Wikimedia Commons.\n#lisboa #portugal #pasteldebelem #historiasdeviagem",
+  "poster": "imagens/p14-capa.jpg",
+  "video": "videos/p14.mp4"
+ },
+ {
+  "data": "2026-12-19",
+  "tema": "Como funciona",
+  "tipo": "carrossel",
+  "titulo": "Uma viagem de presente",
+  "legenda": "Dá pra dar uma viagem de presente sem escolher a data por ninguém.\n\nQuem recebe escolhe tudo: destino, datas e roteiro. Eu cuido do cartão e da curadoria.\n\nSe você está pensando em alguém, me chama no direct que eu te conto como funciona.\n\n#viagemdepresente #curadoriadeviagens #viagemsobmedida #natal",
+  "slides": [
+   {
+    "img": "imagens/p15-1.jpg"
+   },
+   {
+    "img": "imagens/p15-2.jpg"
+   },
+   {
+    "img": "imagens/p15-3.jpg"
+   },
+   {
+    "img": "imagens/p15-4.jpg"
+   }
+  ]
+ },
+ {
+  "data": "2026-12-21",
+  "tema": "A Onai falando",
+  "tipo": "carrossel",
+  "titulo": "O que mais me perguntaram em 2026",
+  "legenda": "As quatro perguntas que mais recebo dos clientes, com a resposta de cada uma.\n\nVocê parcela? Parcelo, sim, mas depende da companhia aérea e do hotel, e preciso consultar cada caso. Aceito cartão de crédito e Pix, boleto não. Não dou desconto: o foco é qualidade.\n\nTem agência física? Não, sou só agência online.\n\nAtende o Brasil inteiro? Atendo.\n\nComo sei que posso confiar na Rota das Rosas? Sou cadastrada no Ministério do Turismo e tenho CNPJ ativo.\n\nFicou alguma pergunta de fora? Deixa nos comentários que eu respondo.\n\n#curadoriadeviagens #viagemsobmedida #duvidasdeviagem",
+  "slides": [
+   {
+    "img": "imagens/p16-1.jpg"
+   },
+   {
+    "img": "imagens/p16-2.jpg"
+   },
+   {
+    "img": "imagens/p16-3.jpg"
+   },
+   {
+    "img": "imagens/p16-4.jpg"
+   },
+   {
+    "img": "imagens/p16-5.jpg"
+   },
+   {
+    "img": "imagens/p16-6.jpg"
+   }
+  ]
+ },
+ {
+  "data": "2026-12-24",
+  "tema": "Histórias",
+  "tipo": "reel",
+  "titulo": "Noite Feliz nasceu aqui",
+  "legenda": "Na véspera de Natal de 1818, numa cidadezinha perto de Salzburgo, um padre e um professor cantaram pela primeira vez uma música feita para aquela missa, com violão.\n\nA igreja de São Nicolau, em Oberndorf, não existe mais. As enchentes do rio Salzach a danificaram com o tempo, ela acabou demolida, e no lugar ficou uma capela pequena. A música, uma das mais conhecidas do Natal, atravessou o mundo.\n\nUm Natal tranquilo pra você e pra sua família.\n\nVocê sabia de onde vinha Noite Feliz?\n\nFotos via Wikimedia Commons: Gakuro (CC BY-SA 3.0), Rufus46, Gerhard Mauracher e Niki.L (CC BY-SA 4.0; reprodução da cópia da canção escrita por Joseph Mohr, na fonte Stille Nacht de Mariapfarr). Pintura de Hubert Sattler, domínio público.\n#noitefeliz #austria #salzburgo #historiasdeviagem",
+  "poster": "imagens/p17-capa.jpg",
+  "video": "videos/p17.mp4"
+ },
+ {
+  "data": "2026-12-26",
+  "tema": "Respiro",
+  "tipo": "imagem",
+  "titulo": "Respiro: outro relógio",
+  "legenda": "Entre o Natal e o Ano-Novo, a semana anda em outro relógio.\n\nBom fim de semana pra você.\n\n#viagemsobmedida #curadoriadeviagens #respiro\n\n(Foto da Onai, acervo próprio. Sem crédito de banco.)",
+  "slides": [
+   {
+    "img": "imagens/p18-1.jpg"
+   }
+  ]
+ },
+ {
+  "data": "2026-12-28",
+  "tema": "Planejamento 2027",
+  "tipo": "carrossel",
+  "titulo": "Feriados de 2027 que viram viagem",
+  "legenda": "2027 tem feriados que, com poucos dias de férias, viram uma viagem de nove dias ou mais.\n\nCarnaval: segunda e terça, 8 e 9 de fevereiro. Com cinco dias de férias, de 1 a 5/02, são 11 dias seguidos, de 30/01 a 09/02, se a sua empresa liberar a segunda e a terça. A quarta de cinzas só entra se também for folga.\n\nSemana Santa: Sexta da Paixão em 26 de março. Com quatro dias de férias, de 22 a 25/03, são nove dias, de 20 a 28/03.\n\nTiradentes cai numa quarta, 21 de abril. Com quatro dias de férias, 19, 20, 22 e 23/04, são nove dias, de 17 a 25/04.\n\nCorpus Christi, quinta 27 de maio. Com férias de 24 a 26/05 e na sexta, 28, são nove dias, de 22 a 30/05, se a quinta for folga na sua empresa.\n\nNo segundo semestre, 7 de setembro, 12 de outubro e 2 de novembro caem na terça. Para cada um, a segunda mais a quarta, a quinta e a sexta de férias rendem nove dias.\n\nNove dias cabem uma região da Europa ou da América do Sul com calma. Com onze, dá pra juntar dois países.\n\nCarnaval, quarta de cinzas e Corpus Christi são ponto facultativo e dependem da cidade e da empresa. As datas oficiais saem em portaria do governo federal no começo do ano.\n\nSe uma dessas datas já tem destino, me conta no direct.\n\n#feriados2027 #planejamentodeviagem #curadoriadeviagens #viagemsobmedida",
+  "slides": [
+   {
+    "img": "imagens/p19-1.jpg"
+   },
+   {
+    "img": "imagens/p19-2.jpg"
+   },
+   {
+    "img": "imagens/p19-3.jpg"
+   },
+   {
+    "img": "imagens/p19-4.jpg"
+   },
+   {
+    "img": "imagens/p19-5.jpg"
+   }
+  ]
+ },
+ {
+  "data": "2026-12-31",
+  "tema": "Histórias",
+  "tipo": "reel",
+  "titulo": "Viena: o ingresso se ganha no sorteio",
+  "legenda": "Amanhã de manhã, a Filarmônica de Viena toca o Concerto de Ano-Novo no Salão Dourado do Musikverein. Os ingressos vendidos ao público passam por um sorteio online, no site oficial da orquestra.\n\nO sorteio não dá o ingresso. Ele dá o direito de comprar. A inscrição é gratuita, e cada pessoa pede até dois lugares para o concerto de 1º de janeiro. Quem é sorteado recebe por e-mail a oferta de compra e tem um prazo para pagar; se não pagar, a oferta vence. Não existe lista de espera, e a orquestra desaconselha comprar em sites de revenda.\n\nPara o concerto de amanhã, a inscrição foi de 1º a 28 de fevereiro de 2026, e os preços iam de 40 a 1.320 euros. A orquestra ainda não divulgou as datas do sorteio para o concerto de 1º de janeiro de 2028. Vale acompanhar o site dela no começo de 2027.\n\nUma ótima virada pra você.\n\nVocê colocaria esse concerto na sua lista?\n\nFonte: Wiener Philharmoniker, página de ingressos e perguntas frequentes do sorteio (wienerphilharmoniker.at). Fotos via Wikimedia Commons: Michał Bulsa e C.Stadler/Bwag (CC BY-SA 4.0), Michal Osmenda (CC BY 2.0), Bohao Zhao (CC BY 3.0).\n#viena #austria #anonovo #filarmonicadeviena",
+  "poster": "imagens/p20-capa.jpg",
+  "video": "videos/p20.mp4"
+ },
+ {
+  "data": "2027-01-02",
+  "tema": "Relacionamento",
+  "tipo": "imagem",
+  "titulo": "Meu destino de 2027: Madri",
+  "legenda": "Qual é o seu destino de 2027?\n\nO meu é Madri. Eu amo a Espanha e desejo morar lá. Madri é solar, viva, vibrante, bonita e jovem.\n\nEscreve o seu aqui nos comentários. Vou ler um por um, e quem sabe ele aparece por aqui ao longo do ano.\n\n#destino2027 #viagem2027 #curadoriadeviagens #madri",
+  "slides": [
+   {
+    "img": "imagens/p21-1.jpg"
+   }
+  ]
+ },
+ {
+  "data": "2027-01-04",
+  "tema": "Destino em detalhe",
+  "tipo": "carrossel",
+  "titulo": "Japão em detalhe",
+  "legenda": "O Japão tem duas épocas que pedem reserva com muita antecedência.\n\nA das cerejeiras, que em Kyoto costumam florir entre o fim de março e o começo de abril. E a das folhas vermelhas, em novembro.\n\nNas duas épocas Kyoto fica cheia, e os hotéis mais procurados costumam ser reservados com meses de antecedência. Como a data das flores muda a cada ano, vale deixar alguns dias a mais na cidade.\n\nPara uma primeira viagem, de 12 a 15 dias dão conta de Tóquio, Kyoto e mais uma cidade.\n\nFaço curadoria para o Japão, como para qualquer lugar do mundo. Se ele está nos seus planos, me chama no direct.\n\nFotos via Wikimedia Commons: capa de Raita Futo (CC BY 2.0), primavera no Daigo-ji de Yousuke (CC BY-SA 2.0), outono no Kiyomizu-dera de Charlie fong (CC BY-SA 4.0). Época das flores e das folhas: Inside Kyoto (insidekyoto.com).\n#japao #kyoto #cerejeiras #curadoriadeviagens",
+  "slides": [
+   {
+    "img": "imagens/p22-1.jpg"
+   },
+   {
+    "img": "imagens/p22-2.jpg"
+   },
+   {
+    "img": "imagens/p22-3.jpg"
+   },
+   {
+    "img": "imagens/p22-4.jpg"
+   },
+   {
+    "img": "imagens/p22-5.jpg"
+   }
+  ]
+ },
+ {
+  "data": "2027-01-07",
+  "tema": "Histórias",
+  "tipo": "reel",
+  "titulo": "Veneza mandou gôndolas pra Versalhes",
+  "legenda": "Em 1674, a República de Veneza mandou gôndolas e gondoleiros para Luís XIV. O destino era o Grande Canal de Versalhes.\n\nOs gondoleiros ficaram morando em casas na ponta do canal, e aquele pedaço do jardim ganhou o apelido de Pequena Veneza.\n\nA gente sempre pensa em Versalhes pelo palácio. Mas o jardim tem história para uma tarde inteira.\n\nVocê sabia que Veneza tinha um pedaço em Versalhes?\n\nFotos do vídeo via Wikimedia Commons: DiscoA340 (CC BY-SA 4.0) e Russell Yarwood (CC BY-SA 2.0). Planta de Versalhes de Jean Delagrive, 1746, domínio público. Demais fotos: acervo enviado pela Onai.\n#versalhes #paris #franca #historiasdeviagem",
+  "poster": "imagens/p23-capa.jpg",
+  "video": "videos/p23.mp4"
+ },
+ {
+  "data": "2027-01-09",
+  "tema": "Prova social",
+  "tipo": "imagem",
+  "titulo": "Depoimento de cliente",
+  "legenda": "“A viagem que fiz para a Europa foi um sonho realizado e eu não teria conseguido se não fosse devido a sua atenção aos detalhes e comprometimento com os clientes.”\n\nCamila M., cliente. Muito obrigada pelo seu depoimento.\n\nQual foi a viagem que realizou um sonho seu?\n\n#clientesrotadasrosas #curadoriadeviagens #viagemsobmedida",
+  "slides": [
+   {
+    "img": "imagens/p24-1.jpg"
+   }
+  ]
+ }
 ];
