@@ -347,7 +347,7 @@ const POSTS = [
   "legenda": "Qual é o seu destino de 2027?\n\nO meu é Madri. Eu amo a Espanha e desejo morar lá. Madri é solar, viva, vibrante, bonita e jovem.\n\nEscreve o seu aqui nos comentários. Vou ler um por um, e quem sabe ele aparece por aqui ao longo do ano.\n\n#destino2027 #viagem2027 #curadoriadeviagens #madri",
   "slides": [
    {
-    "img": "imagens/p21-1.jpg?v=20261209c"
+    "img": "imagens/p21-1.jpg?v=20261209d"
    }
   ]
  },
