@@ -347,7 +347,7 @@ const POSTS = [
   "legenda": "Qual é o seu destino de 2027?\n\nO meu é Madri. Eu amo a Espanha e desejo morar lá. Madri é solar, viva, vibrante, bonita e jovem.\n\nEscreve o seu aqui nos comentários. Vou ler um por um, e quem sabe ele aparece por aqui ao longo do ano.\n\n#destino2027 #viagem2027 #curadoriadeviagens #madri",
   "slides": [
    {
-    "img": "imagens/p21-1.jpg"
+    "img": "imagens/p21-1.jpg?v=20261209c"
    }
   ]
  },
@@ -359,7 +359,7 @@ const POSTS = [
   "legenda": "O Japão guarda mil anos de história e vive no futuro, tudo ao mesmo tempo.\n\nEm Tóquio, o templo Sensō-ji, do século VII, divide o céu com a Tokyo Skytree, a torre mais alta do país. Em Kyoto, capital por mais de mil anos, as cerejeiras cobrem os templos de rosa na primavera, do fim de março ao começo de abril, e em novembro os bordos ficam vermelhos.\n\nNessas duas épocas Kyoto fica cheia, e os hotéis mais procurados costumam ser reservados com meses de antecedência. Como a data das flores muda a cada ano, vale deixar alguns dias a mais na cidade.\n\nPara uma primeira viagem, de 12 a 15 dias dão conta de Tóquio, Kyoto e mais uma cidade.\n\nDo templo mais antigo ao cruzamento mais moderno, eu monto a viagem inteira. Se o Japão está nos seus planos, me chama no direct.\n\n#japao #kyoto #cerejeiras #curadoriadeviagens",
   "slides": [
    {
-    "img": "imagens/p22-1.jpg"
+    "img": "imagens/p22-1.jpg?v=20261209c"
    },
    {
     "img": "imagens/p22-2.jpg"
@@ -395,7 +395,7 @@ const POSTS = [
   "legenda": "“A viagem que fiz para a Europa foi um sonho realizado e eu não teria conseguido se não fosse devido a sua atenção aos detalhes e comprometimento com os clientes.”\n\nCamila M. Muito obrigada pelo seu depoimento. Mensagens assim me lembram por que eu faço curadoria.\n\nQual foi a viagem que realizou um sonho seu?\n\n#clientesrotadasrosas #curadoriadeviagens #viagemsobmedida",
   "slides": [
    {
-    "img": "imagens/p24-1.jpg"
+    "img": "imagens/p24-1.jpg?v=20261209c"
    }
   ]
  }
