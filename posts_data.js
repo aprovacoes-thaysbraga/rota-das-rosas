@@ -235,7 +235,7 @@ const POSTS = [
   "titulo": "Lisboa: receita secreta desde 1837",
   "legenda": "A receita do pastel de Belém é guardada desde 1837.\n\nEla nasceu no Mosteiro dos Jerónimos. Quando Portugal fechou os conventos, em 1834, a receita saiu de lá, e três anos depois uma casa ao lado começou a vender o doce. Continua no mesmo endereço, e a receita fica numa sala chamada Oficina do Segredo, conhecida só pelos mestres pasteleiros.\n\nFica em Belém, a poucos passos do mosteiro e perto da Torre de Belém.\n\nVocê já provou o original?\n\n#lisboa #portugal #pasteldebelem #historiasdeviagem",
   "poster": "imagens/p14-capa.jpg",
-  "video": "videos/p14.mp4"
+  "video": "videos/p14.mp4?v=20261210a"
  },
  {
   "data": "2026-12-19",
@@ -292,7 +292,7 @@ const POSTS = [
   "titulo": "Noite Feliz nasceu aqui",
   "legenda": "Na véspera de Natal de 1818, numa cidadezinha perto de Salzburgo, um padre e um professor cantaram pela primeira vez uma música feita para aquela missa, com violão.\n\nA igreja de São Nicolau, em Oberndorf, não existe mais. As enchentes do rio Salzach a danificaram com o tempo, ela acabou demolida, e no lugar ficou uma capela pequena. A música, uma das mais conhecidas do Natal, atravessou o mundo.\n\nUm Natal tranquilo pra você e pra sua família.\n\nVocê sabia de onde vinha Noite Feliz?\n\n#noitefeliz #austria #salzburgo #historiasdeviagem",
   "poster": "imagens/p17-capa.jpg",
-  "video": "videos/p17.mp4"
+  "video": "videos/p17.mp4?v=20261210a"
  },
  {
   "data": "2026-12-26",
@@ -337,7 +337,7 @@ const POSTS = [
   "titulo": "Viena: o ingresso se ganha no sorteio",
   "legenda": "Amanhã de manhã, a Filarmônica de Viena toca o Concerto de Ano-Novo no Salão Dourado do Musikverein. Os ingressos vendidos ao público passam por um sorteio online, no site oficial da orquestra.\n\nO sorteio não dá o ingresso. Ele dá o direito de comprar. A inscrição é gratuita, e cada pessoa pede até dois lugares para o concerto de 1º de janeiro. Quem é sorteado recebe por e-mail a oferta de compra e tem um prazo para pagar; se não pagar, a oferta vence. Não existe lista de espera, e a orquestra desaconselha comprar em sites de revenda.\n\nPara o concerto de amanhã, a inscrição foi de 1º a 28 de fevereiro de 2026, e os preços iam de 40 a 1.320 euros. A orquestra ainda não divulgou as datas do sorteio para o concerto de 1º de janeiro de 2028. Vale acompanhar o site dela no começo de 2027.\n\nUma ótima virada pra você.\n\nVocê colocaria esse concerto na sua lista?\n\n#viena #austria #anonovo #filarmonicadeviena",
   "poster": "imagens/p20-capa.jpg",
-  "video": "videos/p20.mp4"
+  "video": "videos/p20.mp4?v=20261210a"
  },
  {
   "data": "2027-01-02",
@@ -385,7 +385,7 @@ const POSTS = [
   "titulo": "Veneza mandou gôndolas pra Versalhes",
   "legenda": "Em 1674, a República de Veneza mandou gôndolas e gondoleiros para Luís XIV. O destino era o Grande Canal de Versalhes.\n\nOs gondoleiros ficaram morando em casas na ponta do canal, e aquele pedaço do jardim ganhou o apelido de Pequena Veneza.\n\nA gente sempre pensa em Versalhes pelo palácio. Mas o jardim tem história para uma tarde inteira.\n\nVocê sabia que Veneza tinha um pedaço em Versalhes?\n\n#versalhes #paris #franca #historiasdeviagem",
   "poster": "imagens/p23-capa.jpg",
-  "video": "videos/p23.mp4"
+  "video": "videos/p23.mp4?v=20261210a"
  },
  {
   "data": "2027-01-09",
