@@ -162,7 +162,10 @@ summary.list-title .count{color:var(--muted);font-weight:400;letter-spacing:0;te
 .vctl{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 14px;background:linear-gradient(transparent,rgba(0,0,0,.6));display:flex;align-items:center;gap:12px}
 .play{flex:none;width:40px;height:40px;border-radius:50%;background:#fff;color:#111;display:grid;place-items:center}
 .play svg{width:16px;height:16px}
-.bar{flex:1;height:4px;border-radius:2px;background:rgba(255,255,255,.35);overflow:hidden}
+.bar{flex:1;height:6px;border-radius:3px;background:rgba(255,255,255,.35);overflow:visible;position:relative;cursor:pointer;touch-action:none}
+.bar::before{content:'';position:absolute;left:0;right:0;top:-14px;bottom:-14px}
+.bar i{border-radius:3px}
+.vskip{flex:none;min-width:34px;height:30px;padding:0 6px;border-radius:15px;background:rgba(20,20,30,.55);color:#fff;font-size:12px;font-weight:600;backdrop-filter:blur(4px)}
 .bar i{display:block;height:100%;width:0;background:#fff}
 
 .dec{margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
@@ -336,7 +339,7 @@ summary.list-title .count{color:var(--muted);font-weight:400;letter-spacing:0;te
 
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
-<script src="posts_data.js?v=20261210b"></script>
+<script src="posts_data.js?v=20261210c"></script>
 <script>
 const $ = s => document.querySelector(s);
 const ICON = {
@@ -656,10 +659,20 @@ function open(i, from){
   if(p.tipo==="reel"){
     const c = document.createElement("div");
     c.className = "vctl";
-    c.innerHTML = `<button class="play" aria-label="Reproduzir">${SVG_PLAY}</button><div class="bar"><i></i></div><button class="vexp" aria-label="Ampliar vídeo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>`;
+    c.innerHTML = `<button class="play" aria-label="Reproduzir">${SVG_PLAY}</button><button class="vskip" data-d="-5" aria-label="Voltar 5 segundos">−5s</button><div class="bar"><i></i></div><button class="vskip" data-d="5" aria-label="Avançar 5 segundos">+5s</button><button class="vexp" aria-label="Ampliar vídeo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>`;
     $(".media").appendChild(c);
     c.querySelector(".play").addEventListener("click", toggleVideo);
     c.querySelector(".vexp").addEventListener("click", ampliar);
+    const vv = track.querySelector("video"), br = c.querySelector(".bar"), bi = br.querySelector("i");
+    if(vv){
+      vv.addEventListener("timeupdate", ()=>{ if(vv.duration) bi.style.width = (vv.currentTime/vv.duration*100)+"%"; });
+      const seek = ev=>{ const r = br.getBoundingClientRect(); const f = Math.min(1, Math.max(0, (ev.clientX-r.left)/r.width)); if(vv.duration){ vv.currentTime = f*vv.duration; bi.style.width = (f*100)+"%"; } };
+      let dragging = false;
+      br.addEventListener("pointerdown", ev=>{ dragging = true; br.setPointerCapture(ev.pointerId); seek(ev); });
+      br.addEventListener("pointermove", ev=>{ if(dragging) seek(ev); });
+      br.addEventListener("pointerup", ()=>{ dragging = false; });
+      c.querySelectorAll(".vskip").forEach(b=>b.addEventListener("click", ()=>{ vv.currentTime = Math.min(vv.duration||1e9, Math.max(0, vv.currentTime + (+b.dataset.d))); }));
+    }
   }
 
   $("#dots").innerHTML = sl.length>1 ? sl.map((_,k)=>`<span class="${k?"":"on"}"></span>`).join("") : "";
