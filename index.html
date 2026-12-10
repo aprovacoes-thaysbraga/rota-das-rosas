@@ -152,6 +152,13 @@ summary.list-title .count{color:var(--muted);font-weight:400;letter-spacing:0;te
 .label{margin:0 0 4px;font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
 .cap{margin:0;white-space:pre-line;line-height:1.65;color:color-mix(in srgb,var(--ink) 88%,transparent)}
 
+
+.vexp{flex:none;width:34px;height:34px;border-radius:50%;background:rgba(20,20,30,.55);color:#fff;display:grid;place-items:center;backdrop-filter:blur(4px)}
+.vexp svg{width:16px;height:16px}
+.lb{position:fixed;inset:0;z-index:80;display:grid;place-items:center;background:rgba(20,16,15,.55);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.lb[hidden]{display:none}
+.lb video{height:min(94vh,calc(94vw*16/9));aspect-ratio:9/16;max-width:94vw;border-radius:14px;background:#000;box-shadow:0 20px 70px rgba(0,0,0,.55)}
+.lb .lbx{position:absolute;top:16px;right:16px;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.92);color:#222;display:grid;place-items:center;font-size:22px;line-height:1}
 .vctl{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 14px;background:linear-gradient(transparent,rgba(0,0,0,.6));display:flex;align-items:center;gap:12px}
 .play{flex:none;width:40px;height:40px;border-radius:50%;background:#fff;color:#111;display:grid;place-items:center}
 .play svg{width:16px;height:16px}
@@ -329,7 +336,7 @@ summary.list-title .count{color:var(--muted);font-weight:400;letter-spacing:0;te
 
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
-<script src="posts_data.js?v=20261210a"></script>
+<script src="posts_data.js?v=20261210b"></script>
 <script>
 const $ = s => document.querySelector(s);
 const ICON = {
@@ -649,9 +656,10 @@ function open(i, from){
   if(p.tipo==="reel"){
     const c = document.createElement("div");
     c.className = "vctl";
-    c.innerHTML = `<button class="play" aria-label="Reproduzir">${SVG_PLAY}</button><div class="bar"><i></i></div>`;
+    c.innerHTML = `<button class="play" aria-label="Reproduzir">${SVG_PLAY}</button><div class="bar"><i></i></div><button class="vexp" aria-label="Ampliar vídeo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>`;
     $(".media").appendChild(c);
     c.querySelector(".play").addEventListener("click", toggleVideo);
+    c.querySelector(".vexp").addEventListener("click", ampliar);
   }
 
   $("#dots").innerHTML = sl.length>1 ? sl.map((_,k)=>`<span class="${k?"":"on"}"></span>`).join("") : "";
@@ -671,6 +679,7 @@ function open(i, from){
   if(!jaAberto) $("#close").focus({preventScroll:true});
 }
 function close(){
+  fecharAmpliado();
   stopVideo();
   $("#modal").hidden = true;
   $("#pPrevOut").hidden = true;
@@ -724,6 +733,29 @@ window.addEventListener("pointerup", ()=>{
   const k = Math.round(track.scrollLeft / track.clientWidth);
   track.scrollTo({left:k*track.clientWidth, behavior:"smooth"});
 });
+
+/* ---- vídeo ampliado (fundo desfocado) ---- */
+function ampliar(){
+  const v0 = track.querySelector("video"); if(!v0) return;
+  const t = v0.currentTime, tocando = playing; stopVideo();
+  let lb = document.getElementById("lb");
+  if(!lb){
+    lb = document.createElement("div"); lb.id = "lb"; lb.className = "lb";
+    lb.innerHTML = '<video playsinline controls></video><button class="lbx" aria-label="Fechar">&times;</button>';
+    document.body.appendChild(lb);
+    lb.addEventListener("click", e=>{ if(e.target.tagName!=="VIDEO") fecharAmpliado(); });
+  }
+  const v = lb.querySelector("video"); v.src = v0.currentSrc || v0.src; v.poster = v0.poster || "";
+  lb.hidden = false;
+  v.addEventListener("loadedmetadata", ()=>{ try{ v.currentTime = t; }catch(_){} v.play().catch(()=>{}); }, {once:true});
+  v.load();
+}
+function fecharAmpliado(){
+  const lb = document.getElementById("lb"); if(!lb || lb.hidden) return;
+  const v = lb.querySelector("video"), t = v.currentTime; v.pause(); lb.hidden = true;
+  const v0 = track.querySelector("video"); if(v0){ try{ v0.currentTime = t; }catch(_){} }
+}
+document.addEventListener("keydown", e=>{ const lb = document.getElementById("lb"); if(e.key==="Escape" && lb && !lb.hidden){ e.stopImmediatePropagation(); fecharAmpliado(); } }, true);
 
 let playing = false, fake = 0;
 function toggleVideo(){
